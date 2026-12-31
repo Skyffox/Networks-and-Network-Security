@@ -1,0 +1,24 @@
+# Private keys and certificates (lab 3), see the README to create them
+*.key
+*.pem
+*.crt
+*.csr
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tools and editors
+.ruff_cache/
+.vscode/
+.idea/
+
+# Archives
+*.zip
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini

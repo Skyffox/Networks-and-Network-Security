@@ -1,0 +1,5 @@
+# Lab 4
+matplotlib>=3.7
+# Lab 5
+geopy>=2.0
+networkx>=3.0

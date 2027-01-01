@@ -29,7 +29,6 @@ message_length = message_format.size
 
 
 # The arguments are the fields of the message format.
-# pylint: disable-next=too-many-arguments,too-many-positional-arguments
 def message_encode(msg_type, sequence, initiator, neighbor, operation=0, capability=0, decay=0, payload=0):
     """
     Encodes message fields into a binary format.
